@@ -1,6 +1,6 @@
 # Welcome to the DaisyRec-v2.0 wiki!
+The description of all possible parameter settings used by code in certain algorithms are listed below.
 ## Basic Parameters Description
-The description of all possible parameter settings used by code in certain algorithms are listed below:
 
 | Commands      | Description on Commands| Choices   | Description on Choices  |
 | ------------- | -----------------------|-----------| ------------------------|

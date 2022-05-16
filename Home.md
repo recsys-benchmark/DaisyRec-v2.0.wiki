@@ -1,5 +1,4 @@
 # Welcome to the DaisyRec-v2.0 wiki!
-Here is the tutorial example to instruct you on how to use daisyRec.
 ## Basic Parameters Description
 The description of all possible parameter settings used by code in certain algorithms are listed below:
 

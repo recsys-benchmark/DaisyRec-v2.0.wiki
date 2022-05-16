@@ -20,18 +20,28 @@ The description of all possible parameter settings used by code in certain algor
 | sample_method | negative sampling method                                     | uniform;<br>item-ascd;<br>item-desc;                      | uniformly sampling;<br>sampling popular items with low rank;<br>sampling popular item with high rank |
 | sample_ratio | mix sample method ratio, 0 for all uniform |  |  |
 | num_ng        | the number of negative samples                               |                                                              |                                                              |
-| loss_type | type of loss function | CL;<br>SL;<br>BPR;<br>HL;<br>TL; | Cross-entropy loss for point-wise problem;<br> Square loss for point-wise problem;<br>BPR loss for pair-wise problem;<br>Hinge loss for pair-wise problem;<br>Top-1 Loss for pair-wise problem |
+| loss_type | type of loss function | CL;<br>SL;<br>BPR;<br>HL;<br>TL; | Cross-entropy loss for point-wise problem;<br> Square loss for point-wise problem;<br>BPR loss for pair-wise problem;<br>Hinge loss for pair-wise problem;<br>Top-1 Loss for pair-wise problem; |
 | gpu | the GPU card ID| | |
 
 ## Algorithm-relative Parameter Desciption
 | Commands      | Description on Commands | 
 | ------- | ----------------------------------- |
+| init_method| parameter initializers in the model|
+| optimizer| optimization algorithms in the model| 
+| early_stop | whether to activate early stop mechanism |
+| tune_testset | whether to directly tune on testset |
 | factors | latent factors numbers in the model |
 | reg_1 | L1 regularization |
 | reg_2 | L2 regularization |
-| kl_reg | VAE KL regularization |
 | dropout | dropout rate |
 | lr | learning rate |
 | epochs | training epochs |
 | batch_size | batch size for training |
 | num_layers | number of layers in MLP model |
+| alpha | constant that multiplies the penalty terms in SLiM|
+| elastic | the ElasticNet mixing parameter in SLiM|
+| pop-n | initial selected number of Most-popular in MostPop|
+| maxk | the (max) number of neighbors to take into account in ItemKNN|
+| node_dropout | node dropout ratio in NGCF |
+| mess_dropout | mess dropout ratio in NGCF |
+| kl_reg | VAE KL regularization |
